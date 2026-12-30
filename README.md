@@ -16,14 +16,14 @@ The pedal works normally and all pack amps/cabs are available on the unit. The c
 
 - **POD HD500X 2.62:** tested on hardware with the custom firmware and custom Edit; works.
 - **POD HD500, POD HD Pro, POD HD Desktop, POD HD Pro X 2.62:** firmware validated offline (container, chunks, checksums and diff against the matching official firmware), but **not tested on real hardware**.
-- No custom Edit is included for HD500, HD Pro, HD Desktop or HD Pro X. Their official Edit applications may have separate license checks; that has not been patched or tested here.
+- No custom Edit is included. Their official Edit applictions have separate license checks; that has not been patched or tested here.
 
 ---
 
 ## What you need
 
 - A POD HD500X, HD500, HD Pro, HD Desktop or HD Pro X (use the matching firmware file).
-- A Windows PC with Line6 Central (or Line 6 Updater, depending on your installed Line 6 software).
+- A Windows PC with Line 6 Central (or Line 6 Updater, depending on your installed Line 6 software).
 - A USB cable and the original power supply.
 - Your presets/setlists backed up first.
 
@@ -31,7 +31,7 @@ The pedal works normally and all pack amps/cabs are available on the unit. The c
 
 ---
 
-## 1. Flash the pedal
+## Flash the pedal
 
 1. Close Edit, any DAW, and any audio application using the POD.
 2. Disconnect audio cables from the POD and connect it to the PC via USB.
@@ -59,20 +59,6 @@ After this, the HD Metal, HD Vintage, and HD Bass amps and cabs should be availa
 
 ---
 
-## 2. Use the custom Edit on PC (HD500X)
-
-The official **POD HD500X Edit** still thinks the model packs are not licensed, so it may hide the pack models or substitute them in presets. Use the custom executable when editing pack-based presets:
-
-1. Install the official POD HD500X Edit 2.27 if you have not already done so.
-2. Copy the official installation folder (`C:\Program Files (x86)\Line6\POD HD500X Edit`) to a writable location, for example your Desktop.
-3. In that copy, replace `POD HD500X Edit.exe` with the custom `POD HD500X Edit.exe` from this repository.
-4. Keep the `res` folder next to the executable and run the copy.
-
-Your original installation remains untouched. Only run one copy of Edit (and no other app using the POD) at a time.
-
-**HD500 / HD Pro / HD Desktop / HD Pro X:** no custom Edit is included. If the official Edit hides the pack models on a PC, it may have its own license check separate from the pedal.
-
----
 
 ## Troubleshooting
 
@@ -99,7 +85,7 @@ To go back to stock:
 - The firmware and Edit files remain the property of their respective owners.
 - No hardware modification is required.
 - The modification does not change how much DSP each model uses.
-- The unlock works on the pedal itself; the custom Edit is only for PC editing.
+- The unlock only works on the pedal itself.
 - HD500, HD Pro, HD Desktop and HD Pro X firmware images were validated offline only and have not been tested on real hardware.
 
 SHA-256 checksums:
